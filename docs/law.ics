@@ -34,11 +34,6 @@ DESCRIPTION:[서강대 학사일정] 2027학년도 1학기 장학금 신청
   ~ 2026-11-30)\nhttps://www.sogang.ac.kr/ko/academic-support/calendar
 URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:오늘 2027학년도 1학기 장학금 신청 마감
-TRIGGER:PT9H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8c124bff0a092f22040909961e96ed63@law-secretary
@@ -738,21 +733,6 @@ ACTION:DISPLAY
 DESCRIPTION:오늘 전학년 수강신청
 TRIGGER:PT9H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:465e9cc0a77230f4b40e4c339df35823@law-secretary
-DTSTAMP:20260805T080207Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SEQUENCE:0
-SUMMARY:2학기 개강
-DESCRIPTION:[학사공지] 2026학년도 2학기 재학생 등록금 납부
-  및 주요 학사일정 안내\n근거: 가. 개강일 : 2026년 9월 1
- 일(화)\nhttps://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK
- =1601&siteId=lawschool&pkid=938989
-URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=1601&s
- iteId=lawschool&pkid=938989
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fd2dee62359da0a2bfce43cdcfc1f050@law-secretary
@@ -2191,11 +2171,6 @@ DESCRIPTION:[실무수습] [한국공정거래조정원] 2027년 법학전
 URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=2706&s
  iteId=lawschool&pkid=942191
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:D-1 공정거래조정원 실습 신청 마감
-TRIGGER:-PT15H
-END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:오늘 공정거래조정원 실습 신청 마감
