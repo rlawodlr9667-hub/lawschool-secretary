@@ -1495,11 +1495,6 @@ DESCRIPTION:[일반공지] [서울대학교 공익법률센터] 제18회
 URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=1602&s
  iteId=lawschool&pkid=940570
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:오늘 국제인권강좌 종강(예정)
-TRIGGER:-PT1H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5bd85eb8027d27d653a375fd40e012e@law-secretary
