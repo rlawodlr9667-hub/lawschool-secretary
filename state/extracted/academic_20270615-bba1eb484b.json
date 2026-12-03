@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 학기말 시험 (2027-06-15 ~ 2027-06-21)",
+      "slug": "20270615-bba1eb484b-start",
+      "start_date": "2027-06-15",
+      "start_time": null,
+      "summary": "학기말 시험 시작",
+      "uid": "be31de989f8a65360c368444221fbfc7@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 학기말 시험 (2027-06-15 ~ 2027-06-21)",
+      "slug": "20270615-bba1eb484b-end",
+      "start_date": "2027-06-21",
+      "start_time": null,
+      "summary": "학기말 시험 마감",
+      "uid": "5e7cb546396aa26d4fc383103dad0000@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270615-bba1eb484b",
+  "posted_date": "2027-06-15",
+  "revision": 0,
+  "tab": "academic",
+  "title": "학기말 시험",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

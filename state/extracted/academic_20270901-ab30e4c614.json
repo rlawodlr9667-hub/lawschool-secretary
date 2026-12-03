@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 개강 (2027-09-01 ~ 2027-09-01)",
+      "slug": "20270901-ab30e4c614",
+      "start_date": "2027-09-01",
+      "start_time": null,
+      "summary": "개강",
+      "uid": "1bd7ddd9efeba87dd3595d9b467a7373@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270901-ab30e4c614",
+  "posted_date": "2027-09-01",
+  "revision": 0,
+  "tab": "academic",
+  "title": "개강",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

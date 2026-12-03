@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 3,4학년 수강신청 (2027-08-19 ~ 2027-08-19)",
+      "slug": "20270819-6b88f88516",
+      "start_date": "2027-08-19",
+      "start_time": null,
+      "summary": "3,4학년 수강신청",
+      "uid": "5341c098b57f986e2ee9187d4331b189@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270819-6b88f88516",
+  "posted_date": "2027-08-19",
+  "revision": 0,
+  "tab": "academic",
+  "title": "3,4학년 수강신청",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

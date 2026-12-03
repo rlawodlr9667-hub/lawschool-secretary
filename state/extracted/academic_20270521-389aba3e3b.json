@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 휴학원서 제출 마감 (2027-05-21 ~ 2027-05-21)",
+      "slug": "20270521-389aba3e3b",
+      "start_date": "2027-05-21",
+      "start_time": null,
+      "summary": "휴학원서 제출 마감",
+      "uid": "ed106cf800b3f21d71424339fa2783fc@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270521-389aba3e3b",
+  "posted_date": "2027-05-21",
+  "revision": 0,
+  "tab": "academic",
+  "title": "휴학원서 제출 마감",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

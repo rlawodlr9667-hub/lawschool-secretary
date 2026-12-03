@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 서강문화제: CARDINAL (2027-09-20 ~ 2027-09-24)",
+      "slug": "20270920-5b61376d8d-start",
+      "start_date": "2027-09-20",
+      "start_time": null,
+      "summary": "서강문화제: CARDINAL 시작",
+      "uid": "cb0e9a8e4c2cf1a1083b89ac6a9458a9@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 서강문화제: CARDINAL (2027-09-20 ~ 2027-09-24)",
+      "slug": "20270920-5b61376d8d-end",
+      "start_date": "2027-09-24",
+      "start_time": null,
+      "summary": "서강문화제: CARDINAL 마감",
+      "uid": "28cba37774b1cb543a496850a60bacd3@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270920-5b61376d8d",
+  "posted_date": "2027-09-20",
+  "revision": 0,
+  "tab": "academic",
+  "title": "서강문화제: CARDINAL",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

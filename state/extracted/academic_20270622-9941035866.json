@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 여름방학 시작 (2027-06-22 ~ 2027-06-22)",
+      "slug": "20270622-9941035866",
+      "start_date": "2027-06-22",
+      "start_time": null,
+      "summary": "여름방학 시작",
+      "uid": "fe0b5bcc5e59a7f7432ceb69fa1c5403@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270622-9941035866",
+  "posted_date": "2027-06-22",
+  "revision": 0,
+  "tab": "academic",
+  "title": "여름방학 시작",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

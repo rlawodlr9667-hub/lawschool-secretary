@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 수강과목 취소 마감 (2027-03-29 ~ 2027-03-29)",
+      "slug": "20270329-15d6df1f36",
+      "start_date": "2027-03-29",
+      "start_time": null,
+      "summary": "수강과목 취소 마감",
+      "uid": "f4b56228970c3c7d1a59feee082d2a38@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270329-15d6df1f36",
+  "posted_date": "2027-03-29",
+  "revision": 0,
+  "tab": "academic",
+  "title": "수강과목 취소 마감",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

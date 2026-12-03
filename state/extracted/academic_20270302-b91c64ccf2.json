@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 수강과목 확인 및 변경 (2027-03-02 ~ 2027-03-08)",
+      "slug": "20270302-b91c64ccf2-start",
+      "start_date": "2027-03-02",
+      "start_time": null,
+      "summary": "수강과목 확인 및 변경 시작",
+      "uid": "6ea26cc48d94f687c7569e4a201f59a6@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 수강과목 확인 및 변경 (2027-03-02 ~ 2027-03-08)",
+      "slug": "20270302-b91c64ccf2-end",
+      "start_date": "2027-03-08",
+      "start_time": null,
+      "summary": "수강과목 확인 및 변경 마감",
+      "uid": "b19ddde412ffe10458cb4fb39688e2ef@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270302-b91c64ccf2",
+  "posted_date": "2027-03-02",
+  "revision": 0,
+  "tab": "academic",
+  "title": "수강과목 확인 및 변경",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

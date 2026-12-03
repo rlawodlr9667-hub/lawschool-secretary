@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 부활절휴가 (2027-03-25 ~ 2027-03-26)",
+      "slug": "20270325-105200696f-start",
+      "start_date": "2027-03-25",
+      "start_time": null,
+      "summary": "부활절휴가 시작",
+      "uid": "d134f1dc3404f972cb13753a2da65cbc@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 부활절휴가 (2027-03-25 ~ 2027-03-26)",
+      "slug": "20270325-105200696f-end",
+      "start_date": "2027-03-26",
+      "start_time": null,
+      "summary": "부활절휴가 마감",
+      "uid": "1253081f43c47be4b0f2ae8d8749d4b3@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270325-105200696f",
+  "posted_date": "2027-03-25",
+  "revision": 0,
+  "tab": "academic",
+  "title": "부활절휴가",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

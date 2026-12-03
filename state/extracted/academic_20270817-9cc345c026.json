@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 하계졸업일 (2027-08-17 ~ 2027-08-17)",
+      "slug": "20270817-9cc345c026",
+      "start_date": "2027-08-17",
+      "start_time": null,
+      "summary": "하계졸업일",
+      "uid": "ef00db2212e6b6220e617f02acd46f30@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270817-9cc345c026",
+  "posted_date": "2027-08-17",
+  "revision": 0,
+  "tab": "academic",
+  "title": "하계졸업일",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 중간시험 (2027-04-20 ~ 2027-04-26)",
+      "slug": "20270420-f723114d2c-start",
+      "start_date": "2027-04-20",
+      "start_time": null,
+      "summary": "중간시험 시작",
+      "uid": "1c93e8f678666e5bf3bd4286d18a8a15@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 중간시험 (2027-04-20 ~ 2027-04-26)",
+      "slug": "20270420-f723114d2c-end",
+      "start_date": "2027-04-26",
+      "start_time": null,
+      "summary": "중간시험 마감",
+      "uid": "ae21c52a7f85f603b7fe3ff2e7813d2f@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270420-f723114d2c",
+  "posted_date": "2027-04-20",
+  "revision": 0,
+  "tab": "academic",
+  "title": "중간시험",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

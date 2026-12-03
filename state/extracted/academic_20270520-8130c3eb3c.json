@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 개교기념 축제 (2027-05-20 ~ 2027-05-21)",
+      "slug": "20270520-8130c3eb3c-start",
+      "start_date": "2027-05-20",
+      "start_time": null,
+      "summary": "개교기념 축제 시작",
+      "uid": "000d6d5cc0abb07b8b72e3b4e11f5a61@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 개교기념 축제 (2027-05-20 ~ 2027-05-21)",
+      "slug": "20270520-8130c3eb3c-end",
+      "start_date": "2027-05-21",
+      "start_time": null,
+      "summary": "개교기념 축제 마감",
+      "uid": "d393b97b538acb33d443afbf0b70b7dc@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270520-8130c3eb3c",
+  "posted_date": "2027-05-20",
+  "revision": 0,
+  "tab": "academic",
+  "title": "개교기념 축제",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

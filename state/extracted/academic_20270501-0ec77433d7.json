@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 2027학년도 2학기 장학금 신청 (2027-05-01 ~ 2027-05-31)",
+      "slug": "20270501-0ec77433d7-start",
+      "start_date": "2027-05-01",
+      "start_time": null,
+      "summary": "2027학년도 2학기 장학금 신청 시작",
+      "uid": "55afdfb39a9449019ad1bebb4192db84@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 2027학년도 2학기 장학금 신청 (2027-05-01 ~ 2027-05-31)",
+      "slug": "20270501-0ec77433d7-end",
+      "start_date": "2027-05-31",
+      "start_time": null,
+      "summary": "2027학년도 2학기 장학금 신청 마감",
+      "uid": "0dde298c9306ab7585f0feb0e64eea0f@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270501-0ec77433d7",
+  "posted_date": "2027-05-01",
+  "revision": 0,
+  "tab": "academic",
+  "title": "2027학년도 2학기 장학금 신청",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

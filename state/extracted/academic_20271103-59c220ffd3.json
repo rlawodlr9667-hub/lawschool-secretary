@@ -1,0 +1,33 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 전공 추가신청 및 변경 (2027-11-03 ~ 2027-11-16)",
+      "slug": "20271103-59c220ffd3-start",
+      "start_date": "2027-11-03",
+      "start_time": null,
+      "summary": "전공 추가신청 및 변경 시작",
+      "uid": "564eb9cb387dd2bd763db0ba08d5e9d7@law-secretary"
+    },
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 전공 추가신청 및 변경 (2027-11-03 ~ 2027-11-16)",
+      "slug": "20271103-59c220ffd3-end",
+      "start_date": "2027-11-16",
+      "start_time": null,
+      "summary": "전공 추가신청 및 변경 마감",
+      "uid": "16e761d57a8f89e608f4133b79a6591c@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20271103-59c220ffd3",
+  "posted_date": "2027-11-03",
+  "revision": 0,
+  "tab": "academic",
+  "title": "전공 추가신청 및 변경",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}

@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 개교기념일 (2027-04-18 ~ 2027-04-18)",
+      "slug": "20270418-38f51dda53",
+      "start_date": "2027-04-18",
+      "start_time": null,
+      "summary": "개교기념일",
+      "uid": "d269b39d36365491d0071aa68c62090a@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20270418-38f51dda53",
+  "posted_date": "2027-04-18",
+  "revision": 0,
+  "tab": "academic",
+  "title": "개교기념일",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}
