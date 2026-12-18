@@ -1,0 +1,23 @@
+{
+  "board": "서강대 학사일정",
+  "events": [
+    {
+      "all_day": true,
+      "confidence": "high",
+      "evidence": "학사일정: 종강미사(오전 11시) (2027-12-19 ~ 2027-12-19)",
+      "slug": "20271219-4fcc174e80",
+      "start_date": "2027-12-19",
+      "start_time": null,
+      "summary": "종강미사(오전 11시)",
+      "uid": "06693c78552847ca1b00aa48c6a44acf@law-secretary"
+    }
+  ],
+  "needs_manual": false,
+  "no_events_reason": null,
+  "post_id": "academic:20271219-4fcc174e80",
+  "posted_date": "2027-12-19",
+  "revision": 0,
+  "tab": "academic",
+  "title": "종강미사(오전 11시)",
+  "url": "https://www.sogang.ac.kr/ko/academic-support/calendar"
+}
