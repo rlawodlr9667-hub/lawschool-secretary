@@ -36,19 +36,6 @@ URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:106796f54be222f95407ffd6a25eebbd@law-secretary
-DTSTAMP:20200101T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SEQUENCE:0
-SUMMARY:휴학원서 제출 마감
-DESCRIPTION:[서강대 학사일정] 휴학원서 제출 마감\n근거: 
- 학사일정: 휴학원서 제출 마감 (2026-11-20 ~ 2026-11-20)\nhttps:
- //www.sogang.ac.kr/ko/academic-support/calendar
-URL:https://www.sogang.ac.kr/ko/academic-support/calendar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:6516682ab7c423f47db6c0a45495f15d@law-secretary
 DTSTAMP:20200101T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -75,11 +62,6 @@ URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:D-1 학기말시험 마감
-TRIGGER:-PT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:오늘 학기말시험 마감
 TRIGGER:PT9H
 END:VALARM
@@ -96,11 +78,6 @@ DESCRIPTION:[서강대 학사일정] 종강미사(오전11시)\n근거: 학
  w.sogang.ac.kr/ko/academic-support/calendar
 URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:오늘 종강미사(오전11시)
-TRIGGER:PT9H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:65e9a4f899a56d21ac7071a2b295a5f8@law-secretary
@@ -2183,11 +2160,6 @@ DESCRIPTION:[학사공지] 2026학년도 2학기 재학생 등록금 납부
 URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=1601&s
  iteId=lawschool&pkid=938989
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:D-1 2학기 종강
-TRIGGER:-PT15H
-END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:오늘 2학기 종강
