@@ -86,11 +86,6 @@ DESCRIPTION:[서강대 학사일정] 겨울방학 시작\n근거: 학사일
  kr/ko/academic-support/calendar
 URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:오늘 겨울방학 시작
-TRIGGER:PT9H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed5cfb2ba55c520c2225851f2688b06b@law-secretary
@@ -104,11 +99,6 @@ DESCRIPTION:[서강대 학사일정] 계절수업 개강\n근거: 학사일
  kr/ko/academic-support/calendar
 URL:https://www.sogang.ac.kr/ko/academic-support/calendar
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:오늘 계절수업 개강
-TRIGGER:PT9H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8e582fb1972816642890ebb8deb9e62a@law-secretary
@@ -2643,21 +2633,6 @@ DESCRIPTION:[일반공지] [법무법인(유) 율촌] 2026년 동계 자유
  w.do?bbsConfigFK=1602&siteId=lawschool&pkid=940393
 URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=1602&s
  iteId=lawschool&pkid=940393
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f32ce60eee905b195f1f4c4939c65cb1@law-secretary
-DTSTAMP:20260909T043200Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SEQUENCE:0
-SUMMARY:국제인권강좌 선발결과 발표
-DESCRIPTION:[일반공지] [서울대학교 공익법률센터] 제18회 
- 국제인권 강좌 안내\n근거: 선발결과 발표: 2026. 9. 23. (수
- ) ※ 선발자 개별 이메일 안내\nhttps://lawschool.sogang.ac.kr/fr
- ont/cmsboardview.do?bbsConfigFK=1602&siteId=lawschool&pkid=940570
-URL:https://lawschool.sogang.ac.kr/front/cmsboardview.do?bbsConfigFK=1602&s
- iteId=lawschool&pkid=940570
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
